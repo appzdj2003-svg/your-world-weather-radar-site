@@ -297,11 +297,11 @@ def watch_pitch():
     )
 
 def watch_coming(p):
-    soon = '<span class="tag soon">Coming soon</span>'
+    prem = TAG["prem"]
     return "".join([
-        watch_fig(p, "soon", "soon-ignition.webp", "Ignition", "Ignition rocket-launch dial mockup, coming soon", soon),
-        watch_fig(p, "soon", "soon-apogee.webp", "Apogee", "Apogee rocket-launch dial mockup, coming soon", soon),
-        watch_fig(p, "soon", "soon-gantry.webp", "Gantry", "Gantry rocket-launch dial mockup, coming soon", soon),
+        watch_fig(p, "soon", "soon-ignition.webp", "Ignition", "Ignition, a Premium rocket-launch countdown dial", prem),
+        watch_fig(p, "soon", "soon-apogee.webp", "Apogee", "Apogee, a Premium rocket-launch countdown dial", prem),
+        watch_fig(p, "soon", "soon-gantry.webp", "Gantry", "Gantry, a Premium rocket-launch countdown dial", prem),
     ])
 
 def watch_dials(p, full=False):
@@ -342,7 +342,7 @@ def watch_platforms(sec):
         '<div class="wp-platforms">'
         '<div class="card wp-plat">'
         '<h3>Apple Watch</h3>'
-        '<p>The iPhone 1.0.5 update adds an Apple Watch app with 12 dials and counting, complications, a Smart Stack widget and the Premium Field series.</p>'
+        '<p>The iPhone 1.0.5 update adds an Apple Watch app with 12 dials and counting, complications, a Smart Stack widget and the Premium Field series. The Launch dials Ignition, Apogee and Gantry are live in iOS 1.0.6 (Nov 17, 2026) and 1.0.7 (Dec 3, 2026): Premium countdown dials that run full screen inside the Apple Watch app, plus a Launch complication for corner, circular, rectangular and inline spots on any Apple face, and a Smart Stack card with a live countdown.</p>'
         f'<div class="btns">{as_btn("", sec)}</div>'
         '</div>'
         '<div class="card wp-plat">'
@@ -356,9 +356,9 @@ def watch_platforms(sec):
 def watch_soon_block(p):
     return (
         '<div class="wp-soon">'
-        '<p class="kicker">Coming soon</p>'
+        '<p class="kicker">Now on Apple Watch</p>'
         '<h3>Ignition, Apogee and Gantry</h3>'
-        '<p>Three Premium rocket-launch dials are on the way, with a launch countdown and pad weather at a glance.</p>'
+        '<p>These Launch dials are live on the App Store. They are Premium countdown dials that run full screen inside the Apple Watch app. They shipped in iOS 1.0.6 (live Nov 17, 2026) and are in 1.0.7 (live Dec 3, 2026). There is also a Launch complication for corner, circular, rectangular and inline spots on any Apple face, and a Smart Stack card with a live countdown.</p>'
         f'<div class="wp-grid" role="list">{watch_coming(p)}</div>'
         '</div>'
     )
@@ -379,14 +379,14 @@ def watch_promo():
         '<div class="wp-group"><h3>Luxury</h3><div class="wp-grid" role="list">' + luxury + '</div></div>'
         '<div class="wp-group"><h3>Field</h3><div class="wp-grid" role="list">' + field + '</div></div>'
         '</div></div>'
-        '<p class="wp-seeall"><a class="btn dark" href="watch/">See all watch faces →</a></p>'
+        '<p class="wp-seeall"><a class="btn dark" href="watch/">See all watch dials →</a></p>'
         + watch_platforms("watchpromo")
         + watch_soon_block("")
         + '</section>'
     )
 
 def watch_page():
-    """Dedicated /watch/ gallery of all 12 live dials, plus coming-soon launch dials."""
+    """Dedicated /watch/ gallery of all 12 live dials, plus the Launch dials."""
     p = "../"
     stage, luxury, field = watch_dials(p, full=True)
     faq = (
@@ -398,8 +398,8 @@ def watch_page():
         f'<p>New subscribers get a 7-day free trial, then ${PRICE_M}/mo or ${PRICE_Y}/yr on Apple Watch and Wear OS. Cancel anytime in your store account.</p>'
         '<h3>Does it work on Apple Watch and Wear OS?</h3>'
         '<p>Yes. The Apple Watch app is included with iPhone 1.0.5, with 12 dials, complications and a Smart Stack widget. The Wear OS app comes with Your World Weather Radar on Google Play, with the same 12 faces, a tile, complications and wrist weather alerts.</p>'
-        '<h3>What is coming soon?</h3>'
-        '<p>Ignition, Apogee and Gantry are three Premium rocket-launch dials on the way, with a launch countdown and pad weather at a glance.</p>'
+        '<h3>What are the Launch dials?</h3>'
+        '<p>Ignition, Apogee and Gantry are live on the App Store. They are Premium countdown dials that run full screen inside the Apple Watch app. They shipped in iOS 1.0.6 (live Nov 17, 2026) and are in 1.0.7 (live Dec 3, 2026). There is also a Launch complication for corner, circular, rectangular and inline spots on any Apple face, and a Smart Stack card with a live countdown.</p>'
         '</section>'
     )
     body = (
@@ -422,7 +422,7 @@ def watch_page():
     lead = "12 dials on Apple Watch and 12 faces on Wear OS, with a free Keel and Alto, Premium Luxury and Field collections, and a 7-day free trial."
     page(
         "watch/index.html",
-        "Watch faces: 12 dials on Apple Watch and Wear OS",
+        "Watch dials: 12 dials on Apple Watch and Wear OS",
         "12 dials and counting on Apple Watch, and 12 faces and counting on Wear OS. Keel and Alto are free. Premium unlocks the Luxury and Field collections, with a 7-day free trial, then $4.99/mo or $47.99/yr.",
         body,
         hero("Weather on your wrist. 12 dials and counting.", lead, "On your wrist"),
@@ -649,7 +649,7 @@ def gear():
         '<span class="wp-gear-body"><span class="kicker">On your wrist</span>'
         '<h2>Wear it on your watch</h2>'
         '<p>12 dials and counting on Apple Watch and Wear OS. Keel and Alto are free. Premium unlocks the Luxury and Field collections, with a 7-day free trial for new subscribers.</p>'
-        '<span class="wp-gear-go">See the watch faces →</span></span></a>'
+        '<span class="wp-gear-go">See the watch dials →</span></span></a>'
     )
     b = ('<p class="disclosure" style="margin-top:22px"><strong>Disclosure:</strong> Cards link to the Amazon product page for each named product. We may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Labels like “Top pick” are our own picks, not Amazon deals. We don\'t show prices or ratings because they change daily, so check the current price on Amazon. Card art is our own illustration, not a product photo. <a href="../affiliate-disclosure.html">Details</a></p>'
          + watch_card + jump + secs + dsec + cta("../", "gear", "Pair your gear with live radar and NWS alerts."))
@@ -1117,5 +1117,5 @@ def flight_open_redirect():
 
 
 if __name__ == "__main__":
-    OUTLOOK.build(); build_og(); home(); outlook_page(); features(); pricing(); privacy(); support(); disclosure(); guides(); gear(); ask(); planner("alert-planner/index.html", "plan"); planner("trip-planner/index.html", "trip"); legacy_planners(); go_page(); get_page(); launches_page(); static_fire_page(); flight_page(); flight_open_redirect(); misc()
+    OUTLOOK.build(); build_og(); home(); watch_page(); outlook_page(); features(); pricing(); privacy(); support(); disclosure(); guides(); gear(); ask(); planner("alert-planner/index.html", "plan"); planner("trip-planner/index.html", "trip"); legacy_planners(); go_page(); get_page(); launches_page(); static_fire_page(); flight_page(); flight_open_redirect(); misc()
     print(f"Built {len(PAGES)} pages")
