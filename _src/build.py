@@ -655,7 +655,7 @@ def gear():
         '<p>12 dials and counting on Apple Watch and Wear OS. Keel and Alto are free. Premium unlocks the Luxury and Field collections.</p>'
         '<span class="wp-gear-go">See the watch dials →</span></span></a>'
     )
-    b = ('<p class="disclosure" style="margin-top:22px"><strong>Disclosure:</strong> Cards link to the Amazon product page for each named product. We may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Labels like “Top pick” are our own picks, not Amazon deals. We don\'t show prices or ratings because they change daily, so check the current price on Amazon. Card art is our own illustration, not a product photo. <a href="../affiliate-disclosure.html">Details</a></p>'
+    b = ('<p class="disclosure" style="margin-top:22px;color:#1E293B"><strong>Disclosure:</strong> Cards link to the Amazon product page for each named product. We may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. Labels like “Top pick” are our own picks, not Amazon deals. We don\'t show prices or ratings because they change daily, so check the current price on Amazon. Card art is our own illustration, not a product photo. <a href="../affiliate-disclosure.html">Details</a></p>'
          + GIFT_PICKS + jump + secs + watch_card + cta("../", "gear", "Pair your gear with live radar and NWS alerts."))
     gear_items = []
     for _m in re.finditer(r'<a class="pcard"[^>]*>(.*?)</a>', secs, re.S):
