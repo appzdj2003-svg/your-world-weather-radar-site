@@ -1,0 +1,32 @@
+# Your World Weather Radar
+
+> Your World Weather Radar is a weather app for iPhone and Android with a free rain ETA for your exact location, a live weather radar, storm tracks and National Weather Service alerts. This site also has weather planners, weather safety guides and a weather and storm gear page.
+
+## Main pages
+
+- [Home](https://weather.yourworldapps.si/): overview of the app, live outlook, watch dials and planners.
+- [Features](https://weather.yourworldapps.si/features.html): what the app does, and what is free and what is Premium.
+- [Watch](https://weather.yourworldapps.si/watch/): watch dials, complications and widgets for Apple Watch and Wear OS, including the Launch dials Ignition, Apogee and Gantry on Apple Watch.
+- [Weather & storm gear](https://weather.yourworldapps.si/gear/): rain gear, NOAA weather radios, weather stations, emergency kits, generators, power stations, solar cables and outage backup.
+- [Forecast & Alert Planner](https://weather.yourworldapps.si/alert-planner/): plan weather alerts for a place, activity and dates.
+- [Weather Trip Planner](https://weather.yourworldapps.si/trip-planner/): weather planning for a destination, dates and how you are traveling.
+
+## Weather guides
+
+- [Weather guides](https://weather.yourworldapps.si/guides/): plain-English weather safety guides sourced from the National Weather Service and NOAA.
+- [How to read weather radar](https://weather.yourworldapps.si/guides/how-to-read-weather-radar.html)
+- [Watch vs. warning](https://weather.yourworldapps.si/guides/watch-vs-warning.html)
+- [Hurricane preparedness](https://weather.yourworldapps.si/guides/hurricane-preparedness.html)
+- [Lightning safety](https://weather.yourworldapps.si/guides/lightning-safety.html)
+- [Off-grid emergency weather](https://weather.yourworldapps.si/guides/off-grid-emergency-weather.html)
+- [Flood safety: Turn Around, Don't Drown](https://weather.yourworldapps.si/guides/flood-safety-turn-around.html)
+- [Severe thunderstorm safety](https://weather.yourworldapps.si/guides/thunderstorm-lightning-safety.html)
+- [Tornado safety](https://weather.yourworldapps.si/guides/tornado-watch-vs-warning.html)
+- [Emergency kit](https://weather.yourworldapps.si/guides/weather-emergency-kit.html)
+
+## Get the app and support
+
+- [Get the app](https://weather.yourworldapps.si/get/): opens Google Play or the App Store for your phone.
+- [Google Play](https://play.google.com/store/apps/details?id=com.yourworld.weatheranalyzer): Your World Weather Radar on Android and Wear OS.
+- [App Store](https://apps.apple.com/us/app/your-world-weather-radar/id6822555783): Your World Weather Radar on iPhone and Apple Watch.
+- [Support](https://weather.yourworldapps.si/support.html): help and common questions.
